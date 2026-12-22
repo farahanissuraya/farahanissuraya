@@ -1,27 +1,58 @@
-# 💫 About Me:
-Hi, I’m an Information System Engineering student at UiTM Jasin.<br>I’m currently working on academic projects involving system analysis and design.<br>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc8dd&height=180&section=header&text=hi,%20i'm%20farah!&fontSize=42&fontColor=ffffff" width="100%" alt="hi, i'm farah!" />
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/frhxnys) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/farahanissuraya) 
+### ૮ ˶ᵔ ᵕ ᵔ˶ ა welcome to my little corner!
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=flat&logo=steam&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=flat&logo=battle.net&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=flat&logo=epicgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=lilydaisy&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=lilydaisy&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lilydaisy&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+🎀 student &nbsp;•&nbsp; 🌱 still learning &nbsp;•&nbsp; 🎮 gamer
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lilydaisy&theme=bear&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## 🐰 About me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=lilydaisy&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🎓 Information System Engineering student at **UiTM Jasin**
+- 🌷 Working on academic projects in **system analysis and design**
+- 🎨 I also enjoy playing around with design tools
 
----
-[![](https://visitcount.itsvg.in/api?id=lilydaisy&icon=7&color=10)](https://visitcount.itsvg.in)
+## 🍡 Things I use
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**🌸 Code**
+
+![HTML](https://img.shields.io/badge/HTML-ffc8dd?style=for-the-badge)
+![CSS](https://img.shields.io/badge/CSS-ffafcc?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-fde2a7?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ffd6a5?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-cdb4db?style=for-the-badge)
+
+**🫧 Database & server**
+
+![MySQL](https://img.shields.io/badge/MySQL-bde0fe?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-ffc8dd?style=for-the-badge)
+![Tomcat](https://img.shields.io/badge/Tomcat-fde2a7?style=for-the-badge)
+
+**🎨 Design**
+
+![Photoshop](https://img.shields.io/badge/Photoshop-a2d2ff?style=for-the-badge)
+![Illustrator](https://img.shields.io/badge/Illustrator-ffd6a5?style=for-the-badge)
+![Canva](https://img.shields.io/badge/Canva-b8e0d2?style=for-the-badge)
+
+**🎮 Free time**
+
+![Steam](https://img.shields.io/badge/Steam-bde0fe?style=for-the-badge)
+![Battle.net](https://img.shields.io/badge/Battle.net-a2d2ff?style=for-the-badge)
+![Epic Games](https://img.shields.io/badge/Epic_Games-cdb4db?style=for-the-badge)
+
+## 🐣 Projects
+
+Small projects are on the way... stay tuned! 🍰
+
+## 💌 Say hi
+
+[![Instagram](https://img.shields.io/badge/Instagram-farahanissuraya-ffafcc?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/farahanissuraya)
+![Discord](https://img.shields.io/badge/Discord-frhxnys-cdb4db?style=for-the-badge&logo=discord&logoColor=white)
+
+<div align="center">
+
+### ⋆˚࿔ thank you for stopping by! 𝜗𝜚˚⋆
+
+</div>
