@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc8dd&height=180&section=header&text=hi,%20i'm%20farah!&fontSize=42&fontColor=ffffff" width="100%" alt="hi, i'm farah!" />
+<img src="header.svg" width="100%" alt="hi, i'm farah!" />
 
-### ૮ ˶ᵔ ᵕ ᵔ˶ ა welcome to my little corner!
+<img src="typing.svg" width="75%" alt="welcome to my little corner!" />
 
-🎀 student &nbsp;•&nbsp; 🌱 still learning &nbsp;•&nbsp; 🎮 gamer
+🐾 student &nbsp;•&nbsp; 🌱 still learning &nbsp;•&nbsp; 🎮 gamer
 
 </div>
 
-## 🐰 About me
+## 🐱 About me
 
 - 🎓 Information System Engineering student at **UiTM Jasin**
 - 🌷 Working on academic projects in **system analysis and design**
@@ -36,22 +36,22 @@
 ![Illustrator](https://img.shields.io/badge/Illustrator-ffd6a5?style=for-the-badge)
 ![Canva](https://img.shields.io/badge/Canva-b8e0d2?style=for-the-badge)
 
-**🎮 Free time**
+<img src="divider.svg" width="100%" alt="" />
 
-![Steam](https://img.shields.io/badge/Steam-bde0fe?style=for-the-badge)
-![Battle.net](https://img.shields.io/badge/Battle.net-a2d2ff?style=for-the-badge)
-![Epic Games](https://img.shields.io/badge/Epic_Games-cdb4db?style=for-the-badge)
+## 📜 Quests
 
-## 🐣 Projects
-
-Small projects are on the way... stay tuned! 🍰
+- [x] Create a GitHub account
+- [x] Write my first README
+- [ ] Upload my first project
+- [ ] Graduate! 🎓
 
 ## 💌 Say hi
 
-[![Instagram](https://img.shields.io/badge/Instagram-farahanissuraya-ffafcc?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/farahanissuraya)
-![Discord](https://img.shields.io/badge/Discord-frhxnys-cdb4db?style=for-the-badge&logo=discord&logoColor=white)
+[Instagram](https://instagram.com/farahanissuraya) ♡ Discord: `frhxnys`
 
 <div align="center">
+
+<img src="divider.svg" width="100%" alt="" />
 
 ### ⋆˚࿔ thank you for stopping by! 𝜗𝜚˚⋆
 
