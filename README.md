@@ -47,7 +47,7 @@
 
 ## 💌 Say hi
 
-[Instagram](https://instagram.com/farahanissuraya) ♡ Discord: `frhxnys`
+🐱 [My portfolio](https://farahanissuraya.github.io) ♡ [Instagram](https://instagram.com/farahanissuraya) ♡ Discord: `frhxnys`
 
 <div align="center">
 
